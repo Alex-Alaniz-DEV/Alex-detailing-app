@@ -1,0 +1,30 @@
+ALEX DETAILING - cómo usarla
+
+1. Sube TODA la carpeta (con sus subcarpetas) a tu hosting con https, igual que la de 27granos (Netlify, GitHub Pages, etc.).
+2. Ábrela en el celular y crea tu PIN.
+3. Menú del navegador > "Agregar a pantalla de inicio" para instalarla.
+4. Entra a Más > Catálogo y pon tus precios y lo que incluye cada paquete.
+5. Entra a Inventario y pon el costo de tus productos.
+
+Los datos se guardan en el teléfono. Haz respaldo seguido (Más > Ajustes > Descargar respaldo).
+
+Archivos:
+  index.html            pantalla principal
+  css/styles.css        diseño
+  js/helpers.js         utilidades
+  js/store.js           datos, folios, sellos, cobros
+  js/security.js        PIN y huella
+  js/views.js           pantallas
+  js/app.js             arranque
+  sw.js, manifest.webmanifest, icons/   instalación y modo sin internet
+
+GOOGLE SHEETS (opcional)
+  1. Crea una hoja nueva en Google Sheets.
+  2. Extensiones > Apps Script. Borra lo que haya y pega el contenido de apps-script.gs.
+  3. Cambia PON-AQUI-TU-CLAVE por una clave tuya.
+  4. Implementar > Nueva implementación > Aplicación web.
+     Ejecutar como: yo. Quién tiene acceso: Cualquier persona. Implementar y autorizar.
+  5. Copia el enlace que termina en /exec.
+  6. En la app: Más > Ajustes > Google Sheets. Pega el enlace y la clave, y toca "Guardar y sincronizar".
+  - No pongas fórmulas en las pestañas Catalogo, Inventario, Clientes, Cobros ni Ajustes (se reescriben). Usa otra pestaña para tus cuentas.
+  - Si cambias el script, hay que hacer una "Nueva implementación" otra vez.
